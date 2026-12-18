@@ -1,0 +1,48 @@
+{
+  "uuid": "9c1d2e47-5b3a-4f60-8a71-2d4e6f8b0c13",
+  "name": "pl-oer-element-datapath",
+  "title": "PrairieLearn OER Element: Datapath",
+  "timezone": "America/Los_Angeles",
+  "topics": [
+    {
+      "name": "RISC-V datapath",
+      "color": "blue1",
+      "description": "Questions that use pl-datapath with the built-in RISC-V single-cycle diagram."
+    },
+    {
+      "name": "Datapath tools",
+      "color": "gray1",
+      "description": "Instructor tools and custom-diagram demos."
+    }
+  ],
+  "tags": [
+    {
+      "name": "datapath",
+      "color": "blue2",
+      "description": ""
+    },
+    {
+      "name": "riscv",
+      "color": "green1",
+      "description": ""
+    },
+    {
+      "name": "cs61c",
+      "color": "orange1",
+      "description": ""
+    },
+    {
+      "name": "tools",
+      "color": "gray2",
+      "description": ""
+    }
+  ],
+  "assessmentSets": [
+    {
+      "abbrev": "EX",
+      "name": "Example",
+      "heading": "Examples",
+      "color": "blue1"
+    }
+  ]
+}

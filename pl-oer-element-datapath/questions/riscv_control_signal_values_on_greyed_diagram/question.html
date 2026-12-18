@@ -1,0 +1,31 @@
+<pl-question-panel>
+  <p>For the following instruction, give the value of each control signal that is asked about.</p>
+  <p><code><b>sw x5 12(x6)</b></code></p>
+  <p><b>RegWEn</b>: type the value in the box on the RegWEn line.</p>
+  <p><b>BSel</b>: type the value in the box on the BSel line.</p>
+  <p><b>MemRW</b>: type the value in the box on the MemRW line.</p>
+  <p><b>WBSel</b>: type the value in the box on the WBSel line.</p>
+  <p>Write the number of the mux input that is selected (as labeled on the diagram), or 0 / 1 for a plain on/off signal. Write X if the signal is a Don&rsquo;t Care. Only the boxed signals are asked; everything else is greyed out.</p>
+</pl-question-panel>
+
+<pl-overlay width="1000" height="460">
+  <pl-background>
+    <pl-datapath answers-name="dp" diagram="riscv-single-cycle" instruction="sw x5 12(x6)" width="1000" weight="0" legend="false" dim-fixed="true"></pl-datapath>
+  </pl-background>
+  <pl-location left="322" top="409">
+    <div class="dp-box" style="--dp-n:1"><pl-string-input answers-name="regwen" correct-answer="0" ignore-case="true" allow-blank="true" size="1" show-help-text="false" weight="1"></pl-string-input></div>
+  </pl-location>
+  <pl-location left="618" top="409">
+    <div class="dp-box" style="--dp-n:1"><pl-string-input answers-name="bsel" correct-answer="1" ignore-case="true" allow-blank="true" size="1" show-help-text="false" weight="1"></pl-string-input></div>
+  </pl-location>
+  <pl-location left="789" top="409">
+    <div class="dp-box" style="--dp-n:1"><pl-string-input answers-name="memrw" correct-answer="1" ignore-case="true" allow-blank="true" size="1" show-help-text="false" weight="1"></pl-string-input></div>
+  </pl-location>
+  <pl-location left="937" top="409">
+    <div class="dp-box" style="--dp-n:1"><pl-string-input answers-name="wbsel" correct-answer="X" ignore-case="true" allow-blank="true" size="1" show-help-text="false" weight="1"></pl-string-input></div>
+  </pl-location>
+</pl-overlay>
+
+<pl-answer-panel>
+  <p>A store writes memory (<code>MemRW = 1</code>) and no register (<code>RegWEn = 0</code>), so <code>WBSel</code> does not matter (X).</p>
+</pl-answer-panel>

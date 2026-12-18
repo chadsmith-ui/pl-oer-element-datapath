@@ -1,0 +1,11 @@
+{
+  "uuid": "5a7e9c21-3d84-4f1b-b6a0-8c2d4e6f1a97",
+  "longName": "Datapath element demo",
+  "allowAccess": [
+    {
+      "institution": "Any",
+      "startDate": "2020-01-01T00:00:01",
+      "endDate": "2099-12-31T23:59:59"
+    }
+  ]
+}

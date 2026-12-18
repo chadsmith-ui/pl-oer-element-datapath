@@ -1,0 +1,38 @@
+{
+  "uuid": "e4b8d6a2-1c93-4a05-8f7e-3b5d9c1a2e60",
+  "type": "Homework",
+  "title": "All pl-datapath example questions",
+  "set": "Example",
+  "number": "1",
+  "zones": [
+    {
+      "title": "Example questions",
+      "questions": [
+        {
+          "id": "datapath_question_builder",
+          "points": 1
+        },
+        {
+          "id": "riscv_control_signal_values_on_greyed_diagram",
+          "points": 1
+        },
+        {
+          "id": "riscv_focus_on_writeback_mux",
+          "points": 1
+        },
+        {
+          "id": "riscv_random_instruction",
+          "points": 1
+        },
+        {
+          "id": "riscv_toggle_wires_with_value_boxes",
+          "points": 1
+        },
+        {
+          "id": "toy_adder_custom_diagram_pack",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

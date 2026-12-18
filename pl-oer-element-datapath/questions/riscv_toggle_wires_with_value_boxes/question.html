@@ -1,0 +1,23 @@
+<pl-question-panel>
+  <p>Consider the single-cycle datapath and the instruction <code>andi x5, x6, 0x1</code>.</p>
+  <p>Click wire segments to turn them <b>ON</b> (thick red) for the data and control signals this instruction uses.
+     Where a gray box appears on a wire, enter that wire's value in <b>hexadecimal</b> (the <code>0x</code> is already shown beside the box).</p>
+</pl-question-panel>
+
+<pl-overlay width="1000" height="556">
+  <pl-background>
+    <pl-datapath diagram="riscv-single-cycle" answers-name="dp" instruction="andi x5, x6, 0x1" width="1000" weight="39"></pl-datapath>
+  </pl-background>
+  <pl-location left="79" top="299">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_pcsel__pcmux_sel" base="16" correct-answer="0" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+  <pl-location left="333" top="392">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_regwen__reg_wen" base="16" correct-answer="1" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+  <pl-location left="825" top="407">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_memrw__dmem" base="16" correct-answer="0" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+  <pl-location left="948" top="372">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_wbsel__wbmux_sel" base="16" correct-answer="1" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+</pl-overlay>

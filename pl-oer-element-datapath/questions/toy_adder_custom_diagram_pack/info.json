@@ -1,0 +1,12 @@
+{
+  "uuid": "7b1e2c90-52f4-4c47-8a54-0c6f1e9a4d33",
+  "type": "v3",
+  "title": "Datapath demo: a made-up adder (diagram pack inside the question)",
+  "topic": "Datapath tools",
+  "tags": [
+    "datapath",
+    "tools"
+  ],
+  "gradingMethod": "Internal",
+  "partialCredit": true
+}

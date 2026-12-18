@@ -1,0 +1,12 @@
+{
+  "uuid": "f52ca93e-2bb7-45a4-be3e-8aa8d21c40e7",
+  "type": "v3",
+  "title": "Single-cycle datapath: random instruction",
+  "topic": "RISC-V datapath",
+  "tags": [
+    "datapath",
+    "riscv"
+  ],
+  "gradingMethod": "Internal",
+  "partialCredit": true
+}

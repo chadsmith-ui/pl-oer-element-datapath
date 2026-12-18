@@ -1,0 +1,12 @@
+{
+  "uuid": "9f24b0e6-4a54-45f8-8f33-33571f74f87e",
+  "type": "v3",
+  "title": "Single-cycle datapath: focus on the write-back mux",
+  "topic": "RISC-V datapath",
+  "tags": [
+    "datapath",
+    "riscv"
+  ],
+  "gradingMethod": "Internal",
+  "partialCredit": true
+}

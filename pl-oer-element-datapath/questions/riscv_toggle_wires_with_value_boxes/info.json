@@ -1,0 +1,12 @@
+{
+  "uuid": "daca8527-fcce-4929-987b-343ddb87e771",
+  "type": "v3",
+  "title": "Single-cycle datapath: toggle wire segments",
+  "topic": "RISC-V datapath",
+  "tags": [
+    "datapath",
+    "riscv"
+  ],
+  "gradingMethod": "Internal",
+  "partialCredit": true
+}

@@ -1,0 +1,16 @@
+<pl-question-panel>
+  <p>Consider the single-cycle datapath and the instruction <code>{{params.instr}}</code>. {{params.branch_note}}</p>
+  <p>Set every <b>thick</b> wire: click it to turn it red (carries data) or black (does not).
+     Where a box appears on a wire, enter that control signal's value in hexadecimal (the <code>0x</code> is shown beside the box).</p>
+</pl-question-panel>
+
+<pl-overlay width="1000" height="556">
+  <pl-background>
+    <pl-datapath diagram="riscv-single-cycle" answers-name="dp" instruction="{{params.instr}}" branch-taken="{{params.taken}}" width="1000" weight="11">
+{{#params.wires}}      <pl-wire name="{{name}}" mutable="true" initial-state="unset" weight="1"></pl-wire>
+{{/params.wires}}    </pl-datapath>
+  </pl-background>
+{{#params.boxes}}  <pl-location left="{{left}}" top="{{top}}">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_{{loc}}" base="16" correct-answer="{{answer}}" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+{{/params.boxes}}</pl-overlay>

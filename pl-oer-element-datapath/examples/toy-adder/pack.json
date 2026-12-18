@@ -1,0 +1,46 @@
+{
+ "name": "Toy adder (example pack, not RISC-V)",
+ "labels": {
+  "rega__add_a": "Register A to adder input A",
+  "sel__mux_sel": "Mux select signal"
+ },
+ "groups": [
+  [
+   "mux__j_o",
+   "j_o__out"
+  ]
+ ],
+ "controls": {
+  "sel": "sel__mux_sel"
+ },
+ "control_wires": [
+  "sel__mux_sel"
+ ],
+ "presets": {
+  "add": {
+   "on": [
+    "rega__add_a",
+    "regb__j_b",
+    "j_b__add_b",
+    "add__mux_0",
+    "mux__j_o",
+    "j_o__out"
+   ],
+   "ctl": {
+    "sel": 0
+   }
+  },
+  "const": {
+   "on": [
+    "regb__j_b",
+    "j_b__mux_1",
+    "mux__j_o",
+    "j_o__out",
+    "sel__mux_sel"
+   ],
+   "ctl": {
+    "sel": 1
+   }
+  }
+ }
+}

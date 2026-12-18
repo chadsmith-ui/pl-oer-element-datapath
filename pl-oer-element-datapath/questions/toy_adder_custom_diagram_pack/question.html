@@ -1,0 +1,18 @@
+<pl-question-panel>
+  <p>This tiny datapath is <b>not</b> RISC-V: it is the example pack in the <code>toy-adder/</code> folder next to this file.
+  The mux select is 0 (choose the adder result). Click the thick wires to show where data flows, and type the select value in the box.</p>
+</pl-question-panel>
+
+<pl-overlay width="1000" height="596">
+  <pl-background>
+    <pl-datapath answers-name="dp" diagram="toy-adder" instruction="add" tooltips="true" width="1000" weight="4">
+      <pl-wire name="rega__add_a"  mutable="true" initial-state="unset" weight="1"></pl-wire>
+      <pl-wire name="add__mux_0"   mutable="true" initial-state="unset" weight="1"></pl-wire>
+      <pl-wire name="j_b__mux_1"   mutable="true" initial-state="off"   weight="1"></pl-wire>
+      <pl-wire name="mux__j_o"     mutable="true" initial-state="unset" weight="1"></pl-wire>
+    </pl-datapath>
+  </pl-background>
+  <pl-location left="804" top="406">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_sel__mux_sel" base="10" correct-answer="0" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+</pl-overlay>

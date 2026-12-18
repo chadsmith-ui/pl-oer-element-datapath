@@ -1,0 +1,26 @@
+<pl-question-panel>
+  <p>Consider the single-cycle datapath and the instruction <code>lw x5, 0(x6)</code>.</p>
+  <p>Focus on the <b>thick</b> wires going into the write-back mux. Grey means "not set yet": click a wire to turn it
+     <b style="color:#d00">red</b> (carries the value this instruction uses) or <b>black</b> (does not). Some wires start with a
+     value that may be wrong, so check every thick wire. The thin wires are given and cannot be changed. Enter the WBSel
+     value in hexadecimal in the box on its wire.</p>
+</pl-question-panel>
+
+<pl-overlay width="1000" height="556">
+  <pl-background>
+    <pl-datapath diagram="riscv-single-cycle" answers-name="dp" instruction="lw x5, 0(x6)" width="1000" weight="4">
+      <!-- instruction="lw ..." sets every wire's solution-state; only the wires below need settings. -->
+      <!-- Thick wires: students set these (weight = points). -->
+      <pl-wire name="wbsel__wbmux_sel"    mutable="true" initial-state="off"   weight="1"></pl-wire>
+      <pl-wire name="j_alu2__wbmux_1"     mutable="true" initial-state="on"    weight="1"></pl-wire>
+      <pl-wire name="dmem_rdata__wbmux_0" mutable="true" initial-state="unset" weight="1"></pl-wire>
+      <pl-wire name="j_pc4__wbmux_2"      mutable="true" initial-state="unset" weight="1"></pl-wire>
+      <!-- Thin wires: fixed context shown to students (initial-state is what they see). -->
+      <pl-wire name="alu__j_alu1"         mutable="false" initial-state="on"></pl-wire>
+      <pl-wire name="j_alu1__dmem_addr"   mutable="false" initial-state="on"></pl-wire>
+    </pl-datapath>
+  </pl-background>
+  <pl-location left="948" top="372">
+    <div class="dp-box" style="--dp-n:1"><pl-integer-input answers-name="v_wbsel__wbmux_sel" base="16" correct-answer="0" label="0x" size="1" show-help-text="false" weight="1"></pl-integer-input></div>
+  </pl-location>
+</pl-overlay>

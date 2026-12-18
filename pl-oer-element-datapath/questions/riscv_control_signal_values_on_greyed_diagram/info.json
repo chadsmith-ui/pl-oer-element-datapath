@@ -1,0 +1,13 @@
+{
+  "uuid": "3f0a6d1e-8c52-4b7a-9d14-5e2b7c9a0f68",
+  "type": "v3",
+  "title": "Single-cycle datapath: control-signal values on a greyed-out diagram",
+  "topic": "RISC-V datapath",
+  "tags": [
+    "datapath",
+    "riscv"
+  ],
+  "gradingMethod": "Internal",
+  "partialCredit": true,
+  "singleVariant": true
+}
