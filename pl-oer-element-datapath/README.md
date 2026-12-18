@@ -4,6 +4,7 @@
 
 Developed at **UC Berkeley** (Go Bears!) by Chad Smith and Sreekar Nagulapalli for the STAR Lab / CS 194-244 course project, with the Berkeley ACE Lab.
 
+- **STAR Lab Project Slide Deck:** https://docs.google.com/presentation/d/1OPxCVhK6iBxYgcF-16FC3eKMRmmMWUIgSIGzoWSHTaI/edit?usp=sharing
 - No separate Docker image or external grader is needed. Everything runs inside PrairieLearn.
 
 ![A solved example question](screenshots/solved_example.png)
