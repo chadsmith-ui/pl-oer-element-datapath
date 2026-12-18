@@ -82,4 +82,4 @@ examples/                   example diagram packs
 
 ## About
 
-UC Berkeley, EECS. Built for CS 61C-style datapath questions and tested in a small paper-versus-PrairieLearn study. License: **TODO: add the license the team agrees on**.
+UC Berkeley, EECS. Built for CS 61C-style datapath questions and tested in a small paper-versus-PrairieLearn study.
