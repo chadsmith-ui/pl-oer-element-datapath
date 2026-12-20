@@ -39,7 +39,7 @@
   ],
   "assessmentSets": [
     {
-      "abbrev": "EX",
+      "abbreviation": "EX",
       "name": "Example",
       "heading": "Examples",
       "color": "blue1"
