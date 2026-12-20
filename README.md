@@ -2,9 +2,9 @@
 
 `pl-datapath` draws a digital-logic datapath diagram and lets students click its wires ON or OFF, with optional value boxes (for example, "what is the value of `WBSel`?"). The wires and boxes are graded automatically. The element is generic: a *diagram pack* (an SVG plus an optional `pack.json`) describes any datapath, and the CS 61C single-cycle RISC-V datapath is built in as `riscv-single-cycle`.
 
-Developed at **UC Berkeley** (Go Bears!) by Chad Smith and Sreekar Nagulapalli for the STAR Lab / CS 194-244 course project, with the Berkeley ACE Lab.
+Developed at **UC Berkeley** (Go Bears!) by Chad Smith and Sreekar Nagulapalli for the STAR Course / CS 194 course project, with the Berkeley ACE Lab.
 
-- **STAR Lab Project Slide Deck:** https://docs.google.com/presentation/d/1OPxCVhK6iBxYgcF-16FC3eKMRmmMWUIgSIGzoWSHTaI/edit?usp=sharing
+- **STAR Course Project Slide Deck:** https://docs.google.com/presentation/d/1OPxCVhK6iBxYgcF-16FC3eKMRmmMWUIgSIGzoWSHTaI/edit?usp=sharing
 - No separate Docker image or external grader is needed. Everything runs inside PrairieLearn.
 
 ![A solved example question](screenshots/solved_example.png)
