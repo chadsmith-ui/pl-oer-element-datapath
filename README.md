@@ -145,6 +145,7 @@ You do not write the `left`/`top` numbers by hand: the question builder prints t
 | `instruction`, `branch-taken` | Optional. If the pack has presets, fills every wire's `solution-state` from the instruction. Branches need `branch-taken="true"` or `"false"`. |
 | `dim-fixed` | `true` draws every wire that is not set by students (not `mutable`) in light grey, so only the wires you ask about stand out. Default false. |
 | `weight="0"` | Makes the diagram display-only: no wire is graded and students cannot click it. Use it when the question is asked entirely with value boxes (see `riscv_control_signal_values_on_greyed_diagram`). |
+| `require-boxes` | Optional, default `true`. Set on `<pl-datapath>` itself (not on `<pl-wire>` or the boxes). If `true`, a submission with any blank value box is rejected as invalid ("Some value boxes were not given a value") instead of being graded. Only boxes whose `answers-name` starts with `v_` are checked (the builder names them that way). `false` lets blank boxes through. Ignored when `weight="0"`. |
 | `legend`, `tooltips` | `legend` (default true) shows the key under the diagram. `tooltips="true"` shows each wire's label on hover. |
 | `mode="builder"` | Shows the question builder instead (see below). `diagram` is optional in this mode: without it the builder asks which diagram to use. |
 | `width` | Diagram width in pixels (300 to 4000, default 1000). Must equal the `width` of the surrounding `pl-overlay`, because value-box positions are pixels measured on it. |
@@ -162,7 +163,7 @@ One per wire (or per group, see below) that you want to configure. Wires you lea
 | `solution-state` | `on` or `off`. Defaults from the instruction preset, else `off`. |
 | `weight` | Points for getting it right (default 0). Only mutable wires can have weight. |
 
-A mutable wire never goes back to "not set" once clicked. A wire the student never touches counts as its initial state, so "not set" is wrong.
+A mutable wire never goes back to "not set" once clicked. A wire the student never touches counts as its initial state, so "not set" is wrong. If a graded wire (mutable, `initial-state="unset"`, weight above 0) is still not set when the student submits, the submission is rejected as invalid ("Some wires were not given a value") and is not graded.
 
 ### Value boxes: `pl-overlay` + `pl-integer-input`
 
@@ -176,6 +177,8 @@ There is no box tag of our own any more. A value box is a PrairieLearn `pl-integ
 - `pl-integer-input`: `answers-name` must be unique in the question; `base="16"` with `label="0x"` (or `base="2"` with `label="0b"`, or `base="10"` with no label); students type bare digits.
   `correct-answer` is written in that base, without a prefix. You always write it yourself: the instruction preset is not consulted. For randomized questions, compute it in `server.py` (see `datapath-riscv-random`).
 - Each input is graded by PrairieLearn on its own (its own `weight`, which must be a whole number). Wires are graded by `pl-datapath`. PrairieLearn combines them as a weighted average.
+- Blank boxes: `<pl-datapath>` rejects the whole submission as invalid ("Some value boxes were not given a value") if any box named `v_<wire>` is blank (see `require-boxes` above). Name your boxes `v_<wire>` so they are found, and do not set `allow-blank="true"` on them, or PrairieLearn will accept the blank and grade it wrong.
+- An invalid submission (an unset wire or a blank box) is not scored, so it is not marked wrong on an exam and does not use up an attempt on a homework.
 - Not supported: leader lines from a box to its wire (the box simply sits at the anchor), and boxes that move when the window is resized (the diagram is a fixed size; on narrow screens it scrolls).
 
 ## What students see
@@ -290,7 +293,7 @@ Add `diagram="name"` to the builder tag only if you want to skip the first scree
 ## Scoring
 
 `pl-datapath` scores its wires: points earned over total wire points (each group counts once). Wrong wires turn dashed with an x in the graded view. Boxes are
-scored by their `pl-integer-input`s. Question score = weighted average, so set `pl-datapath weight` to the total wire points and each box `weight` to its points.
+scored by their `pl-integer-input`s. Submissions with an unset graded wire or a blank value box are rejected as invalid before scoring. Question score = weighted average, so set `pl-datapath weight` to the total wire points and each box `weight` to its points.
 
 ## Older tags
 
